@@ -1,36 +1,28 @@
 Computing in MICA. We currently have the following workstations. 
 
-| **Name**  | **ip address**  | **threads** | **login** |
-|:---------:|:---------------:|:-------:|:---------:|
-| varro     | 132.206.178.105 |    48   | x2go      |
-| paris     | 132.206.178.121 |    40   | x2go      |
-| oncilla   | 132.206.178.132 |    40   | x2go      |
-| varrius   | 132.206.178.104 |    40   | nomachine |
-| venice    | 132.206.178.155 |    20   | x2go      |
-| valentine | 132.206.178.156 |    20   | nomachine |
-| cassio    | 132.206.178.141 |    48   | x2go      |
-| emilia    | 132.206.178.159 |    32   | nomachine |
-| fladgate  | 132.206.178.152 |    40   | x2go      |
-| montano   | 132.206.178.157 |    32   | x2go      |
-| yeatman   | 132.206.178.153 |    40   | nomachine |
-| peto      | 132.206.178.228 |    96   | nomachine |
-| percy     | 132.206.178.227 |    96   | nomachine |
-| Myst1     | 132.206.178.000 |    --   | x2go      |
-| Myst2     | 132.206.178.000 |    --   | x2go      |
+| **Name**  | **threads** | **memory** | **RAID** | **GPU** |
+|:---------:|:-----------:|:----------:|:--------:|:-------:|
+| varro     |    48       | 264GB      |          | 12GB    |
+| paris     |    40       | 132GB      |          | 3GB     |
+| oncilla   |    40       | 132GB      | 15TB     | 3GB     |
+| varrius   |    40       | 132GB      |          | 6GB     |
+| venice    |    20       | 132GB      |          | 8GB     |
+| valentine |    20       | 132GB      |          | 8GB     |
+| cassio    |    48       | 264GB      | 15TB     | 12GB    |
+| emilia    |    32       | 66GB       |          | 2GB     |
+| fladgate  |    40       | 132GB      | 15TB     | 2GB     |
+| montano   |    32       | 66GB       |          | 2GB     |
+| yeatman   |    40       | 66GB       | 15TB     | 2GB     |
+| peto      |    96       | 232GB      | 15TB     | 8GB     |
+| percy     |    96       | 246GB      | 15TB     | 8GB     |
+| bb-comp   |    96       | 264GB      |          | ---     |
 
 
-You can log into the workstations physically, or remotely via ssh/x2go/nomachine. When outside the Bic, you may need to first need to login to login (e.g. ssh -X username@login.bic.mni.mcgill.ca) and can then login to one of the labs computers. All computers are also part of mica.q so you can run distributed jobs on the threads offered by the workstations. 
+You can log into the workstations physically, or remotely via ssh/x2go/nomachine. Note that nomachine locks out other users (except via ssh). When outside the BIC, you may need to first need to login to [McGill's VPN](https://mcgill.service-now.com/itportal?id=kb_article_view&sysparm_article=KB0010687) and can then login to one of the lab computers. Login addresses are [USER]@[NAME].bic-wks.mni.mcgill.ca (for example, jordand@cassio.bic-wks.mni.mcgill.ca)
 
-A few of the the workstations (yeatman, fladgate, oncilla, peto, percy) have RAIDs 
-+ fladgate 15 TB
-+ yeatman 15 TB
-+ oncilla 15TB
-+ peto 15 TB
-+ perci 15TB
+For [cluster jobs](https://www.bic.mni.mcgill.ca/Services/HowToUseSgeBatch), all computers are also part of mica.q so you can run distributed jobs on the threads offered by the workstations. 
 
 Network-disk space is on /data/mica{1|2|3}/. These disks should be used for R+W when running things through all.q 
-+ /data/mica1/ 2TB 
-+ /data/mica2/ 15TB
-+ /data/mica3/ 15TB 
-
-
++ /data/mica1/ 5TB  -- generally for software that is shared across the lab
++ /data/mica2/ 15TB -- generally deprecated now
++ /data/mica3/ 43TB -- generally for clean raw+preprocessed BIDS data (please do not write to here unless your pipeline is finalized and you wish to share it, use a local RAID instead)
