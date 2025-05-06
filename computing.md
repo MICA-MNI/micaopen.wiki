@@ -26,3 +26,17 @@ Network-disk space is on /data/mica{1|2|3}/. These disks should be used for R+W 
 + /data/mica1/ 5TB  -- generally for software that is shared across the lab
 + /data/mica2/ 15TB -- generally deprecated now
 + /data/mica3/ 43TB -- generally for clean raw+preprocessed BIDS data (please do not write to here unless your pipeline is finalized and you wish to share it, use a local RAID instead)
+
+## NEW - flexible remote desktops on bb-comp
+
+We have noMachine licenses to support up to 4 simultaneous remote desktop sessions on bb-compxg-01 (the subnode where GPUs are mounted). 
+
+This could be especially helpful to act as small/flex workstation, e.g., for summer students or people in the lab who don't have their own dedicated workstation. They can connect via the spare laptops that are currently in mainland (there are 2 unused; could also use a testing laptop when they are not already in-use. Login to these laptops using your FULL mcgill email address & password). In principle anybody in the Bernhardt group can also connect, which could be useful if you want to make use of bb-comp's GPUs while also interactively viewing files. Here are the steps on how to connect:
+
+1. Launch NoMachine client (from a lab laptop on the McGill wifi, or from home connected to the McGill VPN)
+
+2. Connect to [bb-compxg-01.bic-node.mni.mcgill.ca](http://bb-compxg-01.bic-node.mni.mcgill.ca/), Port 22, using SSH protocol (note this is different from other remote desktop connections!) with your usual BIC username & password
+3. Create a "New Desktop". There are a few options available here, I recommend "Ubuntu virtual desktop" with Debian, but these are really just aesthetic choices that will affect how the layout looks
+4. Your "New Desktop" will persist even after you close NoMachine, so if you don't plan to reconnect for a long time consider terminating your desktop after
+
+As always, it is recommended to save your projects on a local RAID, which is /export03/data on bb-comp. You can also access the lab shared systems (e.g. /data/mica3). You should also be able to access other local raids (so long as they are shared), for example, /host/cassio/export03/data from bb-comp, and vice-versa (e.g. from cassio I can ls /host/bb-compxg-01/export03/data/jordand).
