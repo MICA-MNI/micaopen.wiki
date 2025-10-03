@@ -19,7 +19,6 @@ Computing in MICA. We currently have the following workstations.
 | bb-compx-01|    96       | 264GB      |          | ---     |
 | bb-compx-02|    96       | 264GB      |          | ---     |
 | bb-compx-03|    96       | 264GB      |          | ---     |
-| bb-compx-03|    96       | 264GB      |          | ---     |
 | bb-compxg-01|    96       | 264GB      |          |8x50GB|
 NOTE: `bb-comp` is also called `varro`
 
@@ -62,7 +61,7 @@ rsync -avz /data/mica3/BIDS_MICs/derivatives/micapipe_v0.2.0/sub-HC001/anat \
     /export02/micapipe_v0.2.0/sub-HC001/anat
 # run
 hippunfold /export02/micapipe_v0.2.0 /export02/hippunfold_v1.3.0 participant \
-    --filter T1w space=nativepro --cores all
+    --filter-T1w space=nativepro --cores all
 # stage-out
 rsync -avz /export02/hippunfold_v1.3.0/hippunfold/sub-HC001 \
     /data/mica3/BIDS_MICs/derivatives/hippunfold_v1.3.0/hippunfold/sub-HC001
