@@ -20,7 +20,7 @@ Computing in MICA. We currently have the following workstations.
 | bb-compx-02|    96       | 264GB      |          | ---     |
 | bb-compx-03|    96       | 264GB      |          | ---     |
 | bb-compxg-01|    96       | 264GB      |          |8x50GB|
-NOTE: `bb-comp` is also called `varro`
+NOTE: `bb-comp` is also called `vergus` or `tank`
 
 
 You can log into the workstations physically, or remotely via ssh/x2go/nomachine. Note that nomachine locks out other users (except via ssh). When outside the BIC, you may need to first need to login to [McGill's VPN](https://mcgill.service-now.com/itportal?id=kb_article_view&sysparm_article=KB0010687) and can then login to one of the lab computers. Login addresses are [USER]@[NAME].bic-wks.mni.mcgill.ca (for example, jordand@cassio.bic-wks.mni.mcgill.ca)
