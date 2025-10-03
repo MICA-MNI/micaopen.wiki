@@ -54,7 +54,7 @@ As always, it is recommended to save your projects on a local RAID, which is /ex
 
 `qsub -l hostname=bb-compx-01 myscript.sh`
 
-, where myscript contains:
+, where `myscript.sh` contains:
 ```
 # stage-in
 rsync -avz /data/mica3/BIDS_MICs/derivatives/micapipe_v0.2.0/sub-HC001/anat \
