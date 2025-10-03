@@ -16,6 +16,12 @@ Computing in MICA. We currently have the following workstations.
 | peto      |    96       | 232GB      | 15TB     | 8GB     |
 | percy     |    96       | 246GB      | 15TB     | 8GB     |
 | bb-comp   |    96       | 264GB      |          | ---     |
+| bb-compx-01|    96       | 264GB      |          | ---     |
+| bb-compx-02|    96       | 264GB      |          | ---     |
+| bb-compx-03|    96       | 264GB      |          | ---     |
+| bb-compx-03|    96       | 264GB      |          | ---     |
+| bb-compxg-01|    96       | 264GB      |          |8x50GB|
+NOTE: `bb-comp` is also called `varro`
 
 
 You can log into the workstations physically, or remotely via ssh/x2go/nomachine. Note that nomachine locks out other users (except via ssh). When outside the BIC, you may need to first need to login to [McGill's VPN](https://mcgill.service-now.com/itportal?id=kb_article_view&sysparm_article=KB0010687) and can then login to one of the lab computers. Login addresses are [USER]@[NAME].bic-wks.mni.mcgill.ca (for example, jordand@cassio.bic-wks.mni.mcgill.ca)
@@ -40,3 +46,34 @@ This could be especially helpful to act as small/flex workstation, e.g., for sum
 4. Your "New Desktop" will persist even after you close NoMachine, so if you don't plan to reconnect for a long time consider terminating your desktop after by logging out before closing nomachine
 
 As always, it is recommended to save your projects on a local RAID, which is /export03/data on bb-comp. You can also access the lab shared systems (e.g. /data/mica3). You should also be able to access other local raids (so long as they are shared), for example, /host/cassio/export03/data from bb-comp, and vice-versa (e.g. from cassio I can ls /host/bb-compxg-01/export03/data/jordand).
+
+## SGE / qsub tips
+
+### Network accessibility 
+
+`qsub` requires network-accessible drives to read/write. These can be network drives like `/data` or local RAIDs with network visibility like `/host/bb-compx-01/export03`. However, network speeds severely limit processing time when there are many files to read/write. Thus it can be a good idea to use your `qsub` host's local RAID, often `/export01` or `/export02`. Ensure you are requesting a host with these available, for example, include the qsub flags: `-l hostname=bb-compx-01` or `-l hostname=bb-comp*`. An example of how to do this might look like this:
+
+`qsub -l hostname=bb-compx-01 myscript.sh`
+
+, where myscript contains:
+```
+# stage-in
+rsync -avz /data/mica3/BIDS_MICs/derivatives/micapipe_v0.2.0/sub-HC001/anat \
+    /export02/micapipe_v0.2.0/sub-HC001/anat
+# run
+hippunfold /export02/micapipe_v0.2.0 /export02/hippunfold_v1.3.0 participant \
+    --filter T1w space=nativepro --cores all
+# stage-out
+rsync -avz /export02/hippunfold_v1.3.0/hippunfold/sub-HC001 \
+    /data/mica3/BIDS_MICs/derivatives/hippunfold_v1.3.0/hippunfold/sub-HC001
+# garbage collection
+rm -rf export02/hippunfold_v1.3.0
+```
+
+### Temporary storage
+
+A second common issue is `/tmp` fills up, causing jobs to fail and sometimes preventing other applications from launching. We can clean this out periodically, and good programs should empty their files from there when done, but you can also avoid this by pointing to a large filesystem:
+
+`export TMPDIR=/export03/data/tmp`
+
+This filesystem can still fill up! So ensure you are collecting your garbage. Also remember that if you `qsub` into another machine then this directory might not exist, so you may want to explicitly define `TMPDIR` in your own code.
