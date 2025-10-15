@@ -1,25 +1,24 @@
 Computing in MICA. We currently have the following workstations. 
 
-| **Name**  | **threads** | **memory** | **RAID** | **GPU** |
-|:---------:|:-----------:|:----------:|:--------:|:-------:|
-| varro     |    48       | 264GB      |          | 12GB    |
-| paris     |    40       | 132GB      |          | 3GB     |
-| oncilla   |    40       | 132GB      | 15TB     | 3GB     |
-| varrius   |    40       | 132GB      |          | 6GB     |
-| venice    |    20       | 132GB      |          | 8GB     |
-| valentine |    20       | 132GB      |          | 8GB     |
-| cassio    |    48       | 264GB      | 15TB     | 12GB    |
-| emilia    |    32       | 66GB       |          | 2GB     |
-| fladgate  |    40       | 132GB      | 15TB     | 2GB     |
-| montano   |    32       | 66GB       |          | 2GB     |
-| yeatman   |    40       | 66GB       | 15TB     | 2GB     |
-| peto      |    96       | 232GB      | 15TB     | 8GB     |
-| percy     |    96       | 246GB      | 15TB     | 8GB     |
-| bb-comp   |    96       | 264GB      |          | ---     |
-| bb-compx-01|    96       | 264GB      |          | ---     |
-| bb-compx-02|    96       | 264GB      |          | ---     |
-| bb-compx-03|    96       | 264GB      |          | ---     |
-| bb-compxg-01|    96       | 264GB      |          |8x50GB|
+| **Name**  | **threads** | **memory** | **export01** | **export02** | **export03** | **GPU** |
+|:---------:|:-----------:|:----------:|:------------:|:------------:|:------------:|:------:|
+| varro | 48 | 252GB | 271G | 836G | - | 11GB |
+| paris | 40 | 126GB | 352G | 860G | - | 3GB |
+| oncilla | 40 | 125GB | 352G | 860G | - | 3GB |
+| varrius | 40 | 126GB | 340G | 284G | - | 6GB |
+| venice | 20 | 125GB | 210G | 745G | - | 8GB |
+| valentine | 20 | 125GB | 335G | 745G | - | 8GB |
+| cassio | 48 | 252GB | 292G | 765G | 15T | 11GB |
+| emilia | 32 | 63GB | 283G | 1.9T | - | 2GB |
+| fladgate | 40 | 126GB | 243G | - | - | 2GB |
+| montano | 32 | 63GB | 280G | 1.9T | - | 2GB |
+| yeatman | - | - | - | - | - | - |
+| peto | - | - | - | - | - | - |
+| percy | 48 | 252GB | 210G | 1.6T | - | 8GB |
+| bb-comp | 96 | 252GB | 82G | 2.5T | - | - |
+| bb-compx-01 | 256 | 504GB | 283G | 18T | - | - |
+| bb-compx-02 | 256 | 504GB | 283G | 18T | - | - |
+| bb-compxg-01 | 128 | 504GB | 283G | 5.3T | 21T | 8x48GB |
 
 NOTE: `bb-comp` is also called `verges` or `tank`
 
