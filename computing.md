@@ -36,7 +36,7 @@ Network-disk space is on /data/mica{1|2|3}/. These disks should be used for R+W 
 
 ## NEW - flexible remote desktops on bb-comp
 
-We have noMachine licenses to support up to 4 simultaneous remote desktop sessions on bb-compxg-01 (the subnode where GPUs are mounted). 
+We have noMachine licenses to support up to 10 simultaneous remote desktop sessions on bb-compxg-01 (the subnode where GPUs are mounted). 
 
 This could be especially helpful to act as small/flex workstation, e.g., for summer students or people in the lab who don't have their own dedicated workstation. They can connect via the spare laptops that are currently in mainland (there are 2 unused; could also use a testing laptop when they are not already in-use. Login to these laptops using your FULL mcgill email address & password). In principle anybody in the Bernhardt group can also connect, which could be useful if you want to make use of bb-comp's GPUs while also interactively viewing files. Here are the steps on how to connect:
 
