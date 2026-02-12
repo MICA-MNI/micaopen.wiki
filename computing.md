@@ -12,10 +12,10 @@ Computing in MICA. We currently have the following workstations.
 | emilia | 32 | 63GB | 283G | 1.9T | - | 2GB |
 | fladgate | 40 | 126GB | 243G | - | - | 2GB |
 | montano | 32 | 63GB | 280G | 1.9T | - | 2GB |
-| yeatman | - | - | - | - | - | - |
-| peto | - | - | - | - | - | - |
+| yeatman | 40 | 126GB | 243G | - | - | 2GB |
+| peto | 48 | 220GB | 241G | 1.6T | - | 8GB |
 | percy | 48 | 252GB | 210G | 1.6T | - | 8GB |
-| gypsy | 12 | 31GB | 147G | - | - | 4GB |
+| gypsy | 12 | 47GB | 147G | - | - | 4GB |
 | bb-comp | 96 | 252GB | 82G | 2.5T | - | - |
 | bb-compx-01 | 256 | 504GB | 283G | 18T | - | - |
 | bb-compx-02 | 256 | 504GB | 283G | 18T | - | - |
