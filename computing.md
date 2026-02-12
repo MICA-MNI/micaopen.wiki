@@ -19,7 +19,9 @@ Computing in MICA. We currently have the following workstations.
 | bb-comp | 96 | 252GB | 82G | 2.5T | - | - |
 | bb-compx-01 | 256 | 504GB | 283G | 18T | - | - |
 | bb-compx-02 | 256 | 504GB | 283G | 18T | - | - |
-| bb-compx-03 | - | - | - | - | - | - |
+| bb-compx-03 | 256 | 504GB | 283G | 18T | - | - |
+| bb-compx-04 | 384 | 503GB | 330G | 3.5T | - | 20GB |
+| bb-compx-05 | 384 | 503GB | 330G | 3.5T | - | 20GB |
 | bb-compxg-01 | 128 | 504GB | 283G | 5.3T | 21T | 8x48GB |
 
 NOTE: `bb-comp` is also called `verges` or `tank`. Some information missing. 
