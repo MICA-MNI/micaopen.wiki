@@ -17,12 +17,13 @@ We encourage you to support the development of this wiki in the following ways:
 
 ## Arrival and How-to  
 + [Arrival](arrival) how to get SIN, McGill Registration, BIC account, GitHub username, slack membership
-+ [MUHC](how_muhc) id, OASIC access permission and MUHC computer access.  
-+ [Booking](how_book) rooms or volunteers  
++ [Fellowships and Awards](Fellowships-and-Awards) Rake in that sweet dough
++ [Booking](how_book) rooms or volunteers
++ [Computing](computing) computing at the BIC
++ [MUHC](how_muhc) id, OASIC access permission and MUHC computer access
 + [Phone](phone) Phone numbers
 + [Remote](remote) access to MICA workstations
-+ [Computing](computing) computing at the BIC
-+ [Fellowships and Awards](Fellowships-and-Awards) Rake in that sweet dough
++ [Repositories](repositories) Brief guideline to deploy repositories
 
 ## Data Acquisition  
 + [MICA 3T protocol](mica_protocol) description of the scanning we do and the parameters
