@@ -12,10 +12,11 @@ A well-structured repository improves reproducibility, usability, and maintainab
 ├── Dockerfile
 ├── LICENSE
 ├── README.md
-├── boutiques
+├── ./boutiques
 │ └── my_function.json
+├── ./docs
 ├── environment.yml
-├── my_function
+├── ./my_function
 │ ├── init.py
 │ ├── my_function.py
 │ └── templates
@@ -41,6 +42,7 @@ A well-structured repository improves reproducibility, usability, and maintainab
 | `my_function/__init__.py` | Marks the directory as a Python package and can expose key functions for easier imports. | REQUIRED (if Python package) |
 | `my_function/my_function.py` | Core implementation of the main functionality or algorithm. This is where the primary logic lives. | REQUIRED |
 | `CITATION.cff` | Provides standardized citation metadata so others can properly cite your software in academic work. Integrates with platforms like GitHub. | OPTIONAL |
+| `docs` | Directory with the documentation if Read the Docs is used. | OPTIONAL |
 | `boutiques/my_function.json` | Describes the tool using the Boutiques framework for standardized execution (e.g., in neuroinformatics pipelines). Enables interoperability and automation. | OPTIONAL |
 | `my_function/templates/dataset_description.json` | Template metadata file describing datasets (commonly used in standards like BIDS). Helps ensure consistent data annotation. | OPTIONAL |
 | `my_function/templates/participants.json` | Template for participant-level metadata. Supports standardized dataset structure and downstream analysis. | OPTIONAL |
