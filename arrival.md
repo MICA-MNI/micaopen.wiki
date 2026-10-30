@@ -12,7 +12,7 @@
 * Tools like gitkraken or GitHub desktop are recommended to interact with these repositories. 
 
 # **BIC-account**
-Ask Boris to write an email to trinity[at]bic[dit]mni[dot]mcgill[dot]ca with you in cc. You should then get your account within a few minutes. 
+Ask Boris to write an email to trinity[at]bic[dot]mni[dot]mcgill[dot]ca with you in cc. You should then get your account within a few minutes. 
 
 # **Slack** 
 Obtain a slack account and then ask someone from the workspace to invite you to the mica slack.
