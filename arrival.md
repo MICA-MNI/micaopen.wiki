@@ -12,7 +12,18 @@
 * Tools like gitkraken or GitHub desktop are recommended to interact with these repositories. 
 
 # **BIC-account**
-Ask Boris to write an email to trinity@bic.mni.mcgill.ca with you in cc. You should then get your account within a few minutes. 
+Ask Boris to write an email to trinity[at]bic[dit]mni[dot]mcgill[dot]ca with you in cc. You should then get your account within a few minutes. 
 
 # **Slack** 
 Obtain a slack account and then ask someone from the workspace to invite you to the mica slack.
+
+# **Offices** 
+If you are assigned a desk in Gatehouse, you will need an access card to open the door to the building and the MICA workspace.
+
+If you have a McGill ID card:
+* Write to froilan[dot]esperanza[at]mcgill[dot]ca asking for access to first and second floor of Gatehouse.
+
+If you don't have a McGill ID card (e.g., affiliate status):
+* Fill out the form to request a blank proxy card [here](https://buildings.medicine.mcgill.ca/ords/f?p=122:1:3714921512141816::::form:TEMPORARY%20ACCESS) - Ask Boris for the full FOAPAL to cover the 10$ fee.
+* Security will contact you once the card is ready. You can follow up with requests[dot]med[at]mcgill[dot]ca to ask about the status of the request (give it a few days).
+* Once you have the card, contact Froilan to get it programmed (see above).
