@@ -1,5 +1,5 @@
 # **Social Insurance Number (SIN)**
-* Visit Service Canada Centre (200 Boulevard René-Lévesque O) with your _"passpport"_ and _"work permit"_
+* Visit Service Canada Centre (200 Boulevard René-Lévesque O) with your passport and work permit
 * After checking your brief information, SIN will be issued
 * If you extend your work permit, you need to revisit the center to update the SIN
 
@@ -15,4 +15,4 @@
 Ask Boris to write an email to trinity@bic.mni.mcgill.ca with you in cc. You should then get your account within a few minutes. 
 
 # **Slack** 
-Obtain a slack account and then ask Boris, Reinder, or Sara for access to the mica slack
+Obtain a slack account and then ask someone from the workspace to invite you to the mica slack.
